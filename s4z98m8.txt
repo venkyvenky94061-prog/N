@@ -771,4 +771,4 @@ async def help(ctx):
 
     await ctx.send(embed=embed)
 
-bot.run(config.TOKEN)
+bot.run()
